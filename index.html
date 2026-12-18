@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emily Spano — Microsoft Data &amp; AI Consultant</title>
+<meta name="description" content="Power BI reports, Power Automate workflows and AI-assisted solutions for teams that need clear numbers and less manual work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f2a44; --navy-2:#16395c; --teal:#0f766e; --teal-soft:#d7efec;
+    --amber:#f2a541; --ink:#1f2937; --muted:#5b6675; --line:#e5e7eb; --bg:#f7f8fa;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:17px}
+  a{color:var(--teal)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:700;color:var(--navy);text-decoration:none;letter-spacing:.2px}
+  nav a{margin-left:24px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+  nav a:hover{color:var(--teal)}
+
+  .hero{background:var(--navy);color:#fff;padding:96px 0 88px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--amber);margin-bottom:18px}
+  .hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 20px;max-width:820px}
+  .hero p{font-size:19px;color:#cfd9e4;max-width:640px;margin:0 0 32px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+  .btn-primary{background:var(--amber);color:var(--navy)}
+  .btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);margin-left:10px}
+  .btn-primary:hover{filter:brightness(1.05)}
+  .tools{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px}
+  .tools span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--navy-2);color:#dbe6f1}
+
+  section{padding:88px 0}
+  section.alt{background:var(--bg)}
+  h2{font-size:34px;color:var(--navy);margin:0 0 12px}
+  .lead{color:var(--muted);max-width:640px;margin:0 0 44px}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+  .card h3{margin:14px 0 8px;color:var(--navy);font-size:20px}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+  .icon{width:44px;height:44px;border-radius:12px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-weight:700}
+
+  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .project{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .project img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--navy)}
+  .project .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tags span{font-size:12.5px;font-weight:700;letter-spacing:.3px;color:var(--teal);background:var(--teal-soft);padding:4px 10px;border-radius:999px}
+  .project h3{margin:0 0 8px;color:var(--navy);font-size:21px}
+  .project p{margin:0 0 14px;color:var(--muted);font-size:16px}
+  .project ul{margin:0 0 18px;padding-left:18px;color:var(--ink);font-size:15px}
+  .project li{margin-bottom:4px}
+  .project .actions{margin-top:auto}
+  .link{font-weight:700;text-decoration:none}
+  .link:after{content:" →"}
+  .note{font-size:14px;color:var(--muted)}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  .step{padding-top:16px;border-top:3px solid var(--teal)}
+  .step:before{counter-increment:s;content:"0" counter(s);font-weight:700;color:var(--amber);font-size:14px;letter-spacing:1px}
+  .step h3{margin:6px 0 6px;color:var(--navy);font-size:18px}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+
+  .contact{background:var(--navy);color:#fff;text-align:center}
+  .contact h2{color:#fff}
+  .contact p{color:#cfd9e4;margin:0 auto 28px;max-width:560px}
+  footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+
+  @media (max-width:860px){
+    .services,.projects{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    nav a:not(.cta){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Emily Spano</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">How I work</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Microsoft Data &amp; AI Consultant</span>
+    <h1>Clear Power BI reports. Less manual work.</h1>
+    <p>I turn operational and financial data into decision-ready Power BI reports, and I automate the repetitive work around them with Power Automate and AI.</p>
+    <a class="btn btn-primary" href="#projects">See the projects</a>
+    <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    <div class="tools">
+      <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Power Automate</span>
+      <span>Microsoft Fabric</span><span>SQL</span><span>Python</span><span>LLM &amp; AI</span>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I can do for you</h2>
+    <p class="lead">Short, well-scoped projects with a clear deliverable. Remote, in English or Italian.</p>
+    <div class="services">
+      <div class="card">
+        <div class="icon">BI</div>
+        <h3>Power BI dashboards</h3>
+        <p>New reports from scratch or a redesign of the ones you have: data model, Power Query, DAX measures and a layout people actually read.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⟳</div>
+        <h3>Power Automate workflows</h3>
+        <p>Approvals, notifications, data collection and scheduled reports — the repetitive steps around your data, done automatically.</p>
+      </div>
+      <div class="card">
+        <div class="icon">f(x)</div>
+        <h3>Data model &amp; AI solutions</h3>
+        <p>Faster, cleaner models and DAX on Microsoft Fabric and SQL, plus AI-assisted summaries and classification built into reports and workflows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="alt">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="lead">Real projects, shared with anonymised or sample data. The Power BI reports are live: open them and use the filters.</p>
+    <div class="projects">
+
+      <article class="project">
+        <img src="assets/project-finance-credit-marketing.jpg" alt="Finance, Credit and Marketing BI Suite cover" loading="lazy">
+        <div class="body">
+          <div class="tags"><span>Power BI</span><span>DAX</span><span>Finance</span></div>
+          <h3>Finance, Credit &amp; Marketing BI Suite</h3>
+          <p>An 8-page report covering the whole administrative and marketing picture of a company.</p>
+          <ul>
+            <li>Reclassified P&amp;L, balance sheet and cash flow with EBITDA, EBIT and net financial position</li>
+            <li>Receivables and payables, invoice aging and per-client credit ratings</li>
+            <li>Marketing ROI by channel, customer lifetime value and purchase frequency</li>
+          </ul>
+          <div class="actions"><a class="link" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiZTc1OThjNjQtYTYwZS00MTgyLWE5NTAtYTc3ZGI1ZDhmMWYxIiwidCI6ImYxOTRhNDA5LTFlZTUtNDY1My1hNjU4LWM3MmUzYTE0MzI2MiJ9">Open the live report</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/project-sales-commercial.jpg" alt="Sales and Commercial Performance cover" loading="lazy">
+        <div class="body">
+          <div class="tags"><span>Power BI</span><span>DAX</span><span>Sales</span></div>
+          <h3>Sales &amp; Commercial Performance</h3>
+          <p>The full commercial cycle of a manufacturing business in one report.</p>
+          <ul>
+            <li>Revenue by business unit and country, budget vs actual with variance</li>
+            <li>Sales by agent with year-over-year comparison</li>
+            <li>Order fulfilment, just-in-time stock and a CRM pipeline by stage</li>
+          </ul>
+          <div class="actions"><a class="link" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiZDkzOTBiOTItODFmZC00NzFmLWJmOWItYjYxYWE5YzZjOWEzIiwidCI6ImYxOTRhNDA5LTFlZTUtNDY1My1hNjU4LWM3MmUzYTE0MzI2MiJ9">Open the live report</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/project-operations-esg.jpg" alt="Operations and ESG Dashboard cover" loading="lazy">
+        <div class="body">
+          <div class="tags"><span>Power BI</span><span>ESG</span><span>Operations</span></div>
+          <h3>Operations &amp; ESG Dashboard</h3>
+          <p>Operations and sustainability brought into a single view.</p>
+          <ul>
+            <li>Retail sales by store and product, revenue vs target</li>
+            <li>Water, energy, CO₂ and waste recycling by site</li>
+            <li>HR and safety scorecards, credit lines and treasury</li>
+          </ul>
+          <div class="actions"><a class="link" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiNDNlZjRiNWEtNmFmYy00YTc3LWFlNWUtM2I2MGYyNzAwNzE3IiwidCI6ImYxOTRhNDA5LTFlZTUtNDY1My1hNjU4LWM3MmUzYTE0MzI2MiJ9">Open the live report</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/project-ai-agents.jpg" alt="AI agents for lead management cover" loading="lazy">
+        <div class="body">
+          <div class="tags"><span>Python</span><span>LLM</span><span>Automation</span></div>
+          <h3>AI agents for lead management</h3>
+          <p>A small team of agents that reads incoming emails, scores each opportunity and drafts a reply.</p>
+          <ul>
+            <li>Structured extraction from unstructured emails with an LLM</li>
+            <li>Rule-based filters first, model scoring second, to keep costs low</li>
+            <li>Daily digest by email; outcomes feed back into the scoring</li>
+          </ul>
+          <div class="actions"><span class="note">Private project — walkthrough on request.</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/project-urban-development.jpg" alt="Urban development predictive app" loading="lazy">
+        <div class="body">
+          <div class="tags"><span>R Shiny</span><span>Machine learning</span><span>Client project</span></div>
+          <h3>Predictive app for urban development</h3>
+          <p>Built for a Dutch urban development company to help planners choose which features to include in new neighbourhoods.</p>
+          <ul>
+            <li>Random Forest models trained on 50 urban features across two cities</li>
+            <li>Interactive map: change the features, see predicted loneliness, safety and quality of life</li>
+          </ul>
+          <div class="actions"><span class="note">Demo and code walkthrough on request.</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="lead">Simple, so you always know where the project stands.</p>
+    <div class="steps">
+      <div class="step"><h3>Short call</h3><p>We agree on the decisions the report or workflow has to support.</p></div>
+      <div class="step"><h3>First version fast</h3><p>A working draft on your data within the first days.</p></div>
+      <div class="step"><h3>Iterations</h3><p>We refine together until it fits how your team works.</p></div>
+      <div class="step"><h3>Handover</h3><p>Documentation and a walkthrough, so your team can use it on its own.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Have a report or a workflow in mind?</h2>
+    <p>Tell me what you need to decide or automate. I will get back to you with a short proposal.</p>
+    <a class="btn btn-primary" href="mailto:emilyspano.dataconsultant@gmail.com">emilyspano.dataconsultant@gmail.com</a>
+  </div>
+</section>
+
+<footer>© Emily Spano · Microsoft Data &amp; AI Consultant · Remote, Italy</footer>
+
+</body>
+</html>
